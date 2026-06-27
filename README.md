@@ -2,10 +2,14 @@
 
 Este es mi primer repositorio en GitHub.
 
-## Descripcion
+## Descripción
 
-Un proyecto de practica para aprender GitHub y Pull Requests.
+Un proyecto de práctica para aprender GitHub y Pull Requests.
 
 ## Uso
 
-Proximamente...
+Próximamente...
+
+## Autor
+
+Matias Unquen
